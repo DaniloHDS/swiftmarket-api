@@ -4,8 +4,8 @@ spring:
 
   datasource:
     url: jdbc:mysql://localhost:3306/swiftmarket_db?createDatabaseIfNotExist=true
-    username: root
-    password: 746960
+    username: YOUR USER
+    password: YOUR PASSWORD
     driver-class-name: com.mysql.cj.jdbc.Driver
 
   jpa:
